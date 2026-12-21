@@ -51,13 +51,10 @@ El script principal utiliza módulos de la biblioteca estándar de Python; `requ
 ### Termux
 
 ```bash
-pkg update && pkg upgrade -y
-pkg install -y git python
-git clone https://github.com/YOUR_USERNAME/fsociety-osint.git
-cd fsociety-osint
+git clone https://github.com/fsociety40444-dot/FSOCIETY-LEGI-N.git
+cd FSOCIETY-LEGI-N
 chmod +x install.sh
 ./install.sh
-python fsociety.py
 ```
 
 ### Kali Linux
