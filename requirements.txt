@@ -1,0 +1,2 @@
+# fsociety currently relies on Python standard-library modules only.
+# Add third-party Python packages here when future features require them.
