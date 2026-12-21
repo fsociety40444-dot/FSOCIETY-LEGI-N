@@ -144,29 +144,22 @@ Issues y pull requests son bienvenidos. Describe el problema, los pasos para rep
 Comando global (Termux)
 
 Ejecuta los siguientes comandos para instalar el acceso global:
-
-mkdir -p ~/.local/bin
-
-cat > ~/.local/bin/fsoecity404 <<'EOF'
+cat > "$PREFIX/bin/fsociety404" <<'EOF'
 #!/data/data/com.termux/files/usr/bin/bash
+
 cd "$HOME/FSOCIETY-LEGI-N" || exit 1
+
+if [ ! -f fsociety.py ]; then
+    echo "[!] No se encontró fsociety.py"
+    exit 1
+fi
+
 exec python3 fsociety.py "$@"
 EOF
 
-chmod +x ~/.local/bin/fsoecity404
+chmod +x "$PREFIX/bin/fsociety404"
 
-echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
-source ~/.bashrc
-
-Ejecutar desde cualquier carpeta
-
-fsoecity404
-
-Actualizar herramienta
-
-cd ~/FSOCIETY-LEGI-N
-git pull
-
+ejecutar fsociety404
 ---
 
 <div align="center">
