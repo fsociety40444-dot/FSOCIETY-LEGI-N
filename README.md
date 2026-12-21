@@ -141,6 +141,32 @@ Utiliza esta herramienta para investigación legítima, auditorías propias, apr
 
 Issues y pull requests son bienvenidos. Describe el problema, los pasos para reproducirlo, el entorno (Termux/Kali) y el resultado esperado. Evita adjuntar información privada.
 
+Comando global (Termux)
+
+Ejecuta los siguientes comandos para instalar el acceso global:
+
+mkdir -p ~/.local/bin
+
+cat > ~/.local/bin/fsoecity404 <<'EOF'
+#!/data/data/com.termux/files/usr/bin/bash
+cd "$HOME/FSOCIETY-LEGI-N" || exit 1
+exec python3 fsociety.py "$@"
+EOF
+
+chmod +x ~/.local/bin/fsoecity404
+
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+
+Ejecutar desde cualquier carpeta
+
+fsoecity404
+
+Actualizar herramienta
+
+cd ~/FSOCIETY-LEGI-N
+git pull
+
 ---
 
 <div align="center">
