@@ -67,13 +67,10 @@ chmod +x install.sh
 ### Kali Linux
 
 ```bash
-sudo apt update
-sudo apt install -y git python3 python3-pip
-git clone https://github.com/YOUR_USERNAME/fsociety-osint.git
-cd fsociety-osint
+git clone https://github.com/fsociety404-dot/FSOCIETY-LEGI-N.git
+cd FSOCIETY-LEGI-N
 chmod +x install.sh
 ./install.sh
-python3 fsociety.py
 ```
 
 > Cambia `YOUR_USERNAME` por el nombre de tu usuario de GitHub y confirma el nombre del repositorio antes de publicar.
