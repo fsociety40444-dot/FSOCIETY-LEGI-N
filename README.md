@@ -59,8 +59,8 @@ El script principal utiliza módulos de la biblioteca estándar de Python; `requ
 
 ```bash
 git clone https://github.com/fsociety40444-dot/FSOCIETY-LEGI-N.git
-cd FSOCIETY-LEGI-N
-chmod +x install.sh
+cd ~/FSOCIETY-LEGI-N
+git status
 ./install.sh
 ```
 
