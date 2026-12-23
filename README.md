@@ -60,7 +60,7 @@ El script principal utiliza módulos de la biblioteca estándar de Python; `requ
 ```bash
 git clone https://github.com/fsociety40444-dot/FSOCIETY-LEGI-N.git
 cd ~/FSOCIETY-LEGI-N
-git status
+chmod +x install.sh
 ./install.sh
 ```
 
@@ -82,7 +82,7 @@ El instalador `install.sh` detecta Termux o sistemas Debian/Kali/Ubuntu, instala
 También puedes ejecutar el script directamente:
 
 ```bash
-python fsociety.py
+python3 fsociety.py
 ```
 
 ## Actualizar
